@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="microservice-payment" />
+        <module name="microservice-user" />
+        <module name="microservice-shoppingCart" />
+        <module name="microservice-order" />
+      </profile>
+      <profile name="Annotation profile for ScalableE-CommercePlatform" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/mapstruct/mapstruct-processor/1.6.3/mapstruct-processor-1.6.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/mapstruct/mapstruct/1.6.3/mapstruct-1.6.3.jar" />
+        </processorPath>
+        <module name="microservice-gateway" />
+        <module name="ecommerce-config" />
+        <module name="microservice-eureka" />
+        <module name="microservice-productCatalog" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="ScalableE-CommercePlatform" options="" />
+      <module name="ecommerce-config" options="-parameters" />
+      <module name="microservice-eureka" options="-parameters" />
+      <module name="microservice-gateway" options="-parameters" />
+      <module name="microservice-order" options="-parameters" />
+      <module name="microservice-payment" options="-parameters" />
+      <module name="microservice-productCatalog" options="-parameters" />
+      <module name="microservice-shoppingCart" options="-parameters" />
+      <module name="microservice-user" options="-parameters" />
+    </option>
+  </component>
+</project>

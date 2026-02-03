@@ -1,0 +1,41 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: msvc-gateway
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
+      routes:
+        - id: msvc-user
+          uri: 'http://localhost:8090'
+          predicates:
+            - Path=/api/user/**
+
+        - id: msvc-productCatalog
+          uri: 'http://localhost:9090'
+          predicates:
+            - Path=/api/product/**
+
+        - id: msvc-shoppingCart
+          uri: 'http://localhost:9010'
+          predicates:
+            - Path=/api/shopping-cart/**,/api/cart-item/**
+
+        - id: msvc-order
+          uri: 'http://localhost:9020'
+          predicates:
+            - Path=/api/order/**
+
+        - id: msvc-payment
+          uri: 'http://localhost:9030'
+          predicates:
+            - Path=/api/payment/**
+
+eureka:
+  client:
+    register-with-eureka: false

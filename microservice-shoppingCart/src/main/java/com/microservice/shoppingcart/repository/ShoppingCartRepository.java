@@ -1,0 +1,12 @@
+package com.microservice.shoppingcart.repository;
+
+import com.microservice.shoppingcart.entities.ShoppingCart;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.Optional;
+
+@Repository
+public interface ShoppingCartRepository extends CrudRepository<ShoppingCart, Long> {
+    Optional<ShoppingCart> findShoppingCartByUserId(Long id);
+}

@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: msvc-shoppingCart
+  config:
+    import: 'optional:configserver:http://localhost:8888'
